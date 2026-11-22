@@ -9,6 +9,16 @@
   A small, dependency-free Firefox extension. Works on <strong>Gemini</strong>, with more sites planned.
 </p>
 
+<p align="center">
+  <a href="https://addons.mozilla.org/firefox/addon/answerfold/"><img src="https://blog.mozilla.org/addons/files/2020/04/get-the-addon-fx-apr-2020.svg" alt="Get AnswerFold for Firefox" height="58"></a>
+</p>
+
+<p align="center">
+  <a href="https://addons.mozilla.org/firefox/addon/answerfold/"><img src="https://img.shields.io/amo/v/answerfold?label=Firefox%20Add-ons&logo=firefoxbrowser" alt="Firefox Add-ons version"></a>
+  <a href="https://github.com/notplato/answerfold/actions/workflows/ci.yml"><img src="https://github.com/notplato/answerfold/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+</p>
+
 ---
 
 When you ask a big question, follow up with a string of clarifying questions, then ask another big question, you end up scrolling back and forth between the two answers you care about. AnswerFold puts a fold bar on every answer. Click it, and the answer folds down to a one-line preview. Click again to open it.
@@ -36,16 +46,16 @@ Want another site? [Open a site request](../../issues/new/choose), or add it you
 
 ## Install
 
-**From Firefox Add-ons:** _coming soon._
+**[Install AnswerFold from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/answerfold/)** (recommended). It updates automatically. Requires Firefox 140 or later.
 
-**From source:**
+**From source** (for development):
 
 1. Download or clone this repository.
 2. Open `about:debugging#/runtime/this-firefox` in Firefox.
 3. Click **Load Temporary Add-on…** and choose `src/manifest.json`.
 4. Open or reload a Gemini chat.
 
-Temporary add-ons are removed when Firefox restarts. Requires Firefox 140 or later.
+Temporary add-ons are removed when Firefox restarts.
 
 ## Something broke?
 
